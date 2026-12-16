@@ -1,0 +1,27 @@
+
+unordered_set<int> us;
+
+// Insert
+us.insert(10);
+us.insert(20);
+
+// Search
+us.find(10);
+us.count(20);
+
+// Erase
+us.erase(10);
+
+// Size
+us.size();
+us.empty();
+
+// Iterate
+for (auto x : us) cout << x << " ";
+
+// Clear
+us.clear();
+
+// Bucket management
+us.reserve(1000);
+us.max_load_factor(0.7);

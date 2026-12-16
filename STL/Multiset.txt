@@ -1,0 +1,27 @@
+
+multiset<int> ms;
+
+ms.insert(10);
+ms.insert(10);
+ms.insert(20);
+
+// Count duplicates
+cout << ms.count(10);
+
+// Erase ALL occurrences
+ms.erase(10);
+
+// Erase only ONE occurrence
+auto it = ms.find(20);
+if (it != ms.end()) ms.erase(it);
+
+// Bounds
+ms.lower_bound(10);
+ms.upper_bound(10);
+
+// Smallest and largest
+*ms.begin();
+*ms.rbegin();
+
+// Size
+ms.size();

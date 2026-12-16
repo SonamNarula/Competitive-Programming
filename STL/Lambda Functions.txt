@@ -1,0 +1,36 @@
+
+// Basic lambda
+auto add = [](int a, int b) {
+    return a + b;
+};
+
+cout << add(10, 20);
+
+// Capture by value
+int x = 10;
+
+auto f1 = [x]() {
+    return x;
+};
+
+// Capture by reference
+auto f2 = [&x]() {
+    x++;
+};
+
+// Capture everything by value
+auto f3 = [=]() {
+    return x;
+};
+
+// Capture everything by reference
+auto f4 = [&]() {
+    x++;
+};
+
+// Custom sorting
+vector<int> v = {5, 2, 8, 1};
+
+sort(v.begin(), v.end(), [](int a, int b) {
+    return a < b;
+});

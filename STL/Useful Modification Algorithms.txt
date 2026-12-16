@@ -1,0 +1,36 @@
+
+vector<int> v = {1, 2, 2, 3, 4};
+
+// Remove elements matching condition
+v.erase(
+    remove_if(v.begin(), v.end(),
+        [](int x) { return x % 2 == 0; }),
+    v.end()
+);
+
+// Rotate left by 2 positions
+rotate(v.begin(), v.begin() + 2, v.end());
+
+// Rotate right by 1
+rotate(v.begin(), v.end() - 1, v.end());
+
+// Swap
+swap(v[0], v[1]);
+
+// Fill
+fill(v.begin(), v.end(), 0);
+
+// Replace
+replace(v.begin(), v.end(), 0, 100);
+
+// Copy
+vector<int> copyV(v.size());
+
+copy(v.begin(), v.end(), copyV.begin());
+
+// Shuffle
+mt19937 rng(
+    chrono::steady_clock::now().time_since_epoch().count()
+);
+
+shuffle(v.begin(), v.end(), rng);

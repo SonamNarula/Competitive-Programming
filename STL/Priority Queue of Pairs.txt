@@ -1,0 +1,20 @@
+
+priority_queue<pair<int,int>> maxHeap;
+
+maxHeap.push({10, 1});
+maxHeap.push({20, 2});
+
+// Lexicographically largest pair
+cout << maxHeap.top().first;
+
+// Min heap of pairs
+priority_queue<
+    pair<int,int>,
+    vector<pair<int,int>>,
+    greater<pair<int,int>>
+> minHeap;
+
+minHeap.push({10, 2});
+minHeap.push({5, 1});
+
+cout << minHeap.top().first; // 5

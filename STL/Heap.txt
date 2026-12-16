@@ -1,0 +1,16 @@
+
+priority_queue<int> pq;
+
+pq.push(10);
+pq.push(30);
+pq.push(20);
+pq.emplace(40);
+
+cout << pq.top();  // 40
+
+pq.pop();
+
+cout << pq.top();  // 30
+
+pq.size();
+pq.empty();

@@ -1,0 +1,25 @@
+
+array<int, 5> a = {1, 2, 3, 4, 5};
+
+// Access
+a[0];
+a.at(1);
+a.front();
+a.back();
+
+// Size
+a.size();
+a.empty();
+
+// Fill
+a.fill(10);
+
+// Sort
+sort(a.begin(), a.end());
+
+// Reverse
+reverse(a.begin(), a.end());
+
+// Min and max
+*min_element(a.begin(), a.end());
+*max_element(a.begin(), a.end());

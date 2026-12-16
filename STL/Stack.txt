@@ -1,0 +1,19 @@
+
+stack<int> st;
+
+// Insert
+st.push(10);
+st.emplace(20);
+
+// Access top
+cout << st.top();
+
+// Remove
+st.pop();
+
+// Check
+st.empty();
+st.size();
+
+// Clear
+while (!st.empty()) st.pop();

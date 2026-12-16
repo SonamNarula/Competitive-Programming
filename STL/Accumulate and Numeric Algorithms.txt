@@ -1,0 +1,44 @@
+
+vector<int> v = {1, 2, 3, 4, 5};
+
+// Sum
+int sum = accumulate(v.begin(), v.end(), 0);
+
+// Long long sum
+long long total = accumulate(
+    v.begin(), v.end(), 0LL
+);
+
+// Product
+int product = accumulate(
+    v.begin(), v.end(), 1, multiplies<int>()
+);
+
+// GCD
+int g = gcd(12, 18);
+
+// LCM
+int l = lcm(12, 18);
+
+// Prefix sum
+vector<int> pref(v.size());
+
+partial_sum(v.begin(), v.end(), pref.begin());
+
+// Adjacent differences
+vector<int> diff(v.size());
+
+adjacent_difference(
+    v.begin(), v.end(), diff.begin()
+);
+
+// Inner product (dot product)
+int dot = inner_product(
+    v.begin(), v.end(), v.begin(), 0
+);
+
+// iota: fill consecutive values
+vector<int> a(10);
+iota(a.begin(), a.end(), 1);
+
+// a = {1,2,3,4,5,6,7,8,9,10}

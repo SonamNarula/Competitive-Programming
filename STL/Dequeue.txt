@@ -1,0 +1,30 @@
+
+deque<int> dq;
+
+// Insert
+dq.push_back(10);
+dq.push_front(20);
+dq.emplace_back(30);
+dq.emplace_front(40);
+
+// Access
+dq.front();
+dq.back();
+dq[0];
+
+// Remove
+dq.pop_back();
+dq.pop_front();
+
+// Size
+dq.size();
+dq.empty();
+
+// Erase
+dq.erase(dq.begin());
+
+// Insert at position
+dq.insert(dq.begin(), 100);
+
+// Iterate
+for (auto x : dq) cout << x << " ";

@@ -1,0 +1,46 @@
+
+vector<int> v = {5, 2, 8, 1, 9};
+
+// Ascending
+sort(v.begin(), v.end());
+
+// Descending
+sort(v.begin(), v.end(), greater<int>());
+
+// Reverse
+reverse(v.begin(), v.end());
+
+// Binary search (sorted range)
+bool found = binary_search(v.begin(), v.end(), 5);
+
+// First element >= x
+auto lb = lower_bound(v.begin(), v.end(), 5);
+
+// First element > x
+auto ub = upper_bound(v.begin(), v.end(), 5);
+
+// Count occurrences in sorted range
+int cnt = ub - lb;
+
+// Minimum and maximum
+int mn = *min_element(v.begin(), v.end());
+int mx = *max_element(v.begin(), v.end());
+
+// Minimum and maximum iterator
+auto mnIt = min_element(v.begin(), v.end());
+auto mxIt = max_element(v.begin(), v.end());
+
+// Find
+auto it = find(v.begin(), v.end(), 5);
+
+// Check all elements
+bool allPositive = all_of(v.begin(), v.end(),
+    [](int x) { return x > 0; });
+
+// Check any element
+bool hasEven = any_of(v.begin(), v.end(),
+    [](int x) { return x % 2 == 0; });
+
+// Check none
+bool noNegative = none_of(v.begin(), v.end(),
+    [](int x) { return x < 0; });

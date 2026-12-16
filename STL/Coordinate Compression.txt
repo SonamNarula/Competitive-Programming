@@ -1,0 +1,19 @@
+
+vector<int> a = {100, 500, 100, 300, 500};
+
+vector<int> vals = a;
+
+sort(vals.begin(), vals.end());
+
+vals.erase(
+    unique(vals.begin(), vals.end()),
+    vals.end()
+);
+
+for (int &x : a) {
+    x = lower_bound(
+        vals.begin(), vals.end(), x
+    ) - vals.begin();
+}
+
+// a = {0, 2, 0, 1, 2}

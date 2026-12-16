@@ -1,0 +1,14 @@
+
+mt19937 rng(
+    chrono::steady_clock::now().time_since_epoch().count()
+);
+
+// Random integer between 1 and 100
+uniform_int_distribution<int> dist(1, 100);
+
+int randomNumber = dist(rng);
+
+// Random long long
+uniform_int_distribution<long long> distLL(1, 1000000000LL);
+
+long long randomLL = distLL(rng);

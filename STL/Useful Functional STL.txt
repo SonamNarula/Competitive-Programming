@@ -1,0 +1,19 @@
+
+plus<int> add;
+minus<int> subtract;
+multiplies<int> multiply;
+divides<int> divide;
+
+cout << add(10, 20);
+cout << subtract(20, 10);
+cout << multiply(5, 4);
+cout << divide(20, 5);
+
+// Greater and less
+greater<int> descending;
+less<int> ascending;
+
+// Negation
+negate<int> neg;
+
+cout << neg(10);

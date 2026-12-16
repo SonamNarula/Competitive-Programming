@@ -1,0 +1,29 @@
+
+// Sort pairs by second element
+vector<pair<int,int>> v;
+
+sort(v.begin(), v.end(), [](auto &a, auto &b) {
+    return a.second < b.second;
+});
+
+// Sort descending by first element
+sort(v.begin(), v.end(), [](auto &a, auto &b) {
+    return a.first > b.first;
+});
+
+// Sort by first ascending,
+// then second descending
+sort(v.begin(), v.end(), [](auto &a, auto &b) {
+    if (a.first != b.first)
+        return a.first < b.first;
+
+    return a.second > b.second;
+});
+
+// Custom comparator function
+bool cmp(int a, int b) {
+    return a > b;
+}
+
+// Usage
+sort(v.begin(), v.end(), cmp);

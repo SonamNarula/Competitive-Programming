@@ -1,0 +1,39 @@
+
+set<int> s;
+
+// Insert
+s.insert(10);
+s.insert(20);
+s.emplace(30);
+
+// Search
+if (s.find(20) != s.end()) {
+    cout << "Found";
+}
+
+// Count: 0 or 1
+s.count(20);
+
+// Smallest and largest
+cout << *s.begin();
+cout << *s.rbegin();
+
+// Erase
+s.erase(20);
+s.erase(s.begin());
+
+// Lower bound: first element >= x
+auto it1 = s.lower_bound(15);
+
+// Upper bound: first element > x
+auto it2 = s.upper_bound(20);
+
+// Size
+s.size();
+s.empty();
+
+// Clear
+s.clear();
+
+// Iterate
+for (auto x : s) cout << x << " ";

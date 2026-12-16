@@ -1,0 +1,35 @@
+
+unordered_map<int, int> freq;
+
+// Frequency counting
+for (int x : arr) {
+    freq[x]++;
+}
+
+// Insert
+freq[10] = 100;
+freq.emplace(20, 200);
+
+// Search safely
+if (freq.find(10) != freq.end()) {
+    cout << freq[10];
+}
+
+// Check existence
+freq.count(10);
+
+// Erase
+freq.erase(10);
+
+// Iterate
+for (auto &it : freq) {
+    cout << it.first << " " << it.second << "\n";
+}
+
+// Size
+freq.size();
+freq.empty();
+
+// Optimization
+freq.reserve(100000);
+freq.max_load_factor(0.7);

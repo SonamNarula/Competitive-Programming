@@ -1,0 +1,39 @@
+
+vector<int> a = {1, 2, 3, 4};
+vector<int> b = {3, 4, 5, 6};
+
+vector<int> result;
+
+// Union
+set_union(
+    a.begin(), a.end(),
+    b.begin(), b.end(),
+    back_inserter(result)
+);
+
+// Intersection
+result.clear();
+
+set_intersection(
+    a.begin(), a.end(),
+    b.begin(), b.end(),
+    back_inserter(result)
+);
+
+// Difference: elements in a but not b
+result.clear();
+
+set_difference(
+    a.begin(), a.end(),
+    b.begin(), b.end(),
+    back_inserter(result)
+);
+
+// Symmetric difference
+result.clear();
+
+set_symmetric_difference(
+    a.begin(), a.end(),
+    b.begin(), b.end(),
+    back_inserter(result)
+);

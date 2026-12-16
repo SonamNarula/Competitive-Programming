@@ -1,0 +1,36 @@
+
+list<int> ls;
+
+// Insert
+ls.push_back(10);
+ls.push_front(20);
+
+// Remove
+ls.pop_back();
+ls.pop_front();
+
+// Insert at iterator
+auto it = ls.begin();
+ls.insert(it, 100);
+
+// Erase
+ls.erase(ls.begin());
+
+// Remove values
+ls.remove(10);
+
+// Reverse
+ls.reverse();
+
+// Sort
+ls.sort();
+
+// Unique consecutive duplicates
+ls.unique();
+
+// Size
+ls.size();
+ls.empty();
+
+// Clear
+ls.clear();

@@ -1,0 +1,42 @@
+
+bitset<8> b(string("10110100"));
+
+// Access
+cout << b[0];
+
+// Set bit
+b.set(2);
+
+// Reset bit
+b.reset(2);
+
+// Flip bit
+b.flip(3);
+
+// Flip all
+b.flip();
+
+// Count set bits
+b.count();
+
+// Check any bit
+b.any();
+
+// Check all bits
+b.all();
+
+// Check no bits
+b.none();
+
+// Convert
+unsigned long x = b.to_ulong();
+string s = b.to_string();
+
+// Bitwise operations
+bitset<8> a("10101010");
+bitset<8> c("11001100");
+
+cout << (a & c);
+cout << (a | c);
+cout << (a ^ c);
+cout << (~a);

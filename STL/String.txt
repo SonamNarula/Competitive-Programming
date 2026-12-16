@@ -1,0 +1,57 @@
+
+string s = "competitive";
+
+// Size
+s.size();
+s.length();
+s.empty();
+
+// Access
+s[0];
+s.front();
+s.back();
+
+// Insert
+s.push_back('!');
+s += " programming";
+s.append(" CP");
+
+// Remove
+s.pop_back();
+s.erase(0, 3);
+
+// Substring
+string sub = s.substr(0, 5);
+
+// Find
+size_t pos = s.find("petitive");
+
+if (pos != string::npos) {
+    cout << pos;
+}
+
+// Replace
+s.replace(0, 3, "CPP");
+
+// Reverse
+reverse(s.begin(), s.end());
+
+// Sort characters
+sort(s.begin(), s.end());
+
+// Character conversion
+char c = toupper('a');
+char d = tolower('A');
+
+// String to integer
+int x = stoi("123");
+long long y = stoll("123456789");
+
+// Integer to string
+string num = to_string(12345);
+
+// Compare
+s.compare("hello");
+
+// Clear
+s.clear();

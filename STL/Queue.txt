@@ -1,0 +1,20 @@
+
+queue<int> q;
+
+// Insert
+q.push(10);
+q.emplace(20);
+
+// Access
+cout << q.front();
+cout << q.back();
+
+// Remove
+q.pop();
+
+// Check
+q.empty();
+q.size();
+
+// Clear
+while (!q.empty()) q.pop();

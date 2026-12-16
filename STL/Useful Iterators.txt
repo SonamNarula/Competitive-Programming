@@ -1,0 +1,25 @@
+
+vector<int> v = {10, 20, 30, 40};
+
+// Forward iterator
+auto it = v.begin();
+
+// Reverse iterator
+auto rit = v.rbegin();
+
+// Advance iterator
+advance(it, 2);
+
+// Distance between iterators
+int d = distance(v.begin(), v.end());
+
+// Next iterator
+auto nx = next(v.begin(), 2);
+
+// Previous iterator
+auto pv = prev(v.end(), 2);
+
+// Insert using back_inserter
+vector<int> a;
+
+copy(v.begin(), v.end(), back_inserter(a));

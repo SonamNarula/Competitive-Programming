@@ -1,0 +1,29 @@
+
+// Multimap: duplicate keys allowed, sorted
+multimap<int, string> mm;
+
+mm.insert({1, "A"});
+mm.insert({1, "B"});
+mm.insert({2, "C"});
+
+// Find all values for a key
+auto range = mm.equal_range(1);
+
+for (auto it = range.first; it != range.second; ++it) {
+    cout << it->second << "\n";
+}
+
+mm.erase(1);
+
+// Unordered multiset: duplicates, no sorting
+unordered_multiset<int> ums;
+
+ums.insert(10);
+ums.insert(10);
+ums.insert(20);
+
+cout << ums.count(10);
+
+// Erase only one occurrence
+auto it = ums.find(10);
+if (it != ums.end()) ums.erase(it);

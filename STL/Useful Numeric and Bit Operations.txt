@@ -1,0 +1,30 @@
+
+// C++17 bit manipulation
+int x = 12;
+
+// Number of leading zero bits
+int leading = __builtin_clz(x);
+
+// Number of trailing zero bits
+int trailing = __builtin_ctz(x);
+
+// Number of set bits
+int setBits = __builtin_popcount(x);
+
+// For long long
+int bits = __builtin_popcountll(100LL);
+
+// Parity: 0 even, 1 odd number of set bits
+int parity = __builtin_parity(x);
+
+// GCD
+int g = gcd(24, 36);
+
+// Absolute value
+int a = abs(-10);
+
+// Power
+double p = pow(2, 10);
+
+// Square root
+double sq = sqrt(100);

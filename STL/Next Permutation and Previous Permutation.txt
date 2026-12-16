@@ -1,0 +1,17 @@
+
+vector<int> v = {1, 2, 3};
+
+// Next permutation
+next_permutation(v.begin(), v.end());
+
+// Previous permutation
+prev_permutation(v.begin(), v.end());
+
+// Generate all permutations
+sort(v.begin(), v.end());
+
+do {
+    for (int x : v) cout << x << " ";
+    cout << "\n";
+
+} while (next_permutation(v.begin(), v.end()));

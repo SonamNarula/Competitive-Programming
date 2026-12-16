@@ -1,0 +1,23 @@
+
+// 2D vector
+int n = 3, m = 4;
+
+vector<vector<int>> mat(n, vector<int>(m, 0));
+
+// Access
+mat[0][0] = 10;
+
+// Iterate
+for (auto &row : mat) {
+    for (auto x : row) {
+        cout << x << " ";
+    }
+    cout << "\n";
+}
+
+// Transpose a square matrix
+for (int i = 0; i < n; i++) {
+    for (int j = i + 1; j < n; j++) {
+        swap(mat[i][j], mat[j][i]);
+    }
+}

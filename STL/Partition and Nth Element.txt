@@ -1,0 +1,25 @@
+
+vector<int> v = {7, 2, 9, 1, 5, 4};
+
+// Partition: even elements first
+auto it = partition(v.begin(), v.end(),
+    [](int x) {
+        return x % 2 == 0;
+    }
+);
+
+// Stable partition preserves relative order
+stable_partition(v.begin(), v.end(),
+    [](int x) {
+        return x % 2 == 0;
+    }
+);
+
+// Nth smallest element (0-indexed)
+nth_element(v.begin(), v.begin() + 2, v.end());
+
+// After this, v[2] is the third smallest element.
+// Both sides are partitioned, not fully sorted.
+
+// Partial sort: smallest 3 sorted
+partial_sort(v.begin(), v.begin() + 3, v.end());
