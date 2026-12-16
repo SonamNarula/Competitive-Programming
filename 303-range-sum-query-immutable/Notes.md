@@ -1,1 +1,0 @@
-<h2>range-sum-query-immutable Notes</h2><hr>[ Time taken: 33m 44s ]
