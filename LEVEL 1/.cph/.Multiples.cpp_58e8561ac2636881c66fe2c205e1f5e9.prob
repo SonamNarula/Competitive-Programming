@@ -1,0 +1,1 @@
+{"name":"Local: Multiples","url":"/Users/sonamnarula/Desktop/cp/LEVEL 1/Multiples.cpp","tests":[{"id":1797583561237,"input":"9 3\n","output":"Multiples\n"},{"id":1797583575967,"input":"12 5\n","output":"No Multiples\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/Users/sonamnarula/Desktop/cp/LEVEL 1/Multiples.cpp","group":"local","local":true}
