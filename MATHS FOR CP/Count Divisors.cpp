@@ -1,30 +1,28 @@
-long long countDivisors(long long n) {
+#include <bits/stdc++.h>
+using namespace std;
 
-    // Stores total number of divisors
-    long long ans = 1;
+int main() {
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
 
-    // Find prime factors up to sqrt(n)
-    for (long long i = 2; i * i <= n; i++) {
+    int t;
+    cin >> t;
 
-        // Stores the power of current prime factor
-        int cnt = 0;
-
-        // Remove all occurrences of factor i
-        while (n % i == 0) {
-
-            n /= i;
-
-            cnt++;
-        }
-
-        // Apply divisor formula: (power + 1)
-        ans *= (cnt + 1);
+    vector<int> numbers(t);
+    int maxN = 0;
+    for (int& n : numbers) {
+        cin >> n;
+        maxN = max(maxN, n);
     }
 
-    // If a prime factor is still remaining,
-    // its power is 1, so multiply by (1 + 1)
-    if (n > 1)
-        ans *= 2;
+    vector<int> divisorCount(maxN + 1);
+    for (int i = 1; i <= maxN; ++i) {
+        for (int multiple = i; multiple <= maxN; multiple += i) {
+            ++divisorCount[multiple];
+        }
+    }
 
-    return ans;
+    for (int n : numbers) {
+        cout << divisorCount[n] << '\n';
+    }
 }
